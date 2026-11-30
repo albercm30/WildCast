@@ -329,6 +329,7 @@ Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-3.145502,35.574187,202
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-3.201319,35.565294,2026-10-31
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-2.447792,34.866833,2026-11-08
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-2.448719,34.867012,2026-11-08
+Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-3.160632,35.570084,2026-11-12
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-2.850772,35.029675,2025-01-02
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-2.981195,35.375514,2025-01-17
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-3.015022,35.007522,2025-01-25
@@ -498,7 +499,6 @@ Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-1.470497,35.032469,202
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-1.470497,35.032469,2025-07-28
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-1.470497,35.032469,2025-07-28
 Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-1.670745,35.213127,2025-07-31
-Connochaetes taurinus,Blue Wildebeest,Mammalia,serengeti,-1.470497,35.032469,2025-07-28
 Equus quagga,Plains Zebra,Mammalia,serengeti,-3.134111,35.442006,2026-01-05
 Equus quagga,Plains Zebra,Mammalia,serengeti,-3.083915,35.48157,2026-01-03
 Equus quagga,Plains Zebra,Mammalia,serengeti,-3.057196,35.572605,2026-01-13
@@ -772,6 +772,7 @@ Equus quagga,Plains Zebra,Mammalia,serengeti,-3.215304,35.549911,2026-10-13
 Equus quagga,Plains Zebra,Mammalia,serengeti,-2.400503,34.836213,2026-10-13
 Equus quagga,Plains Zebra,Mammalia,serengeti,-3.198761,35.565263,2026-10-14
 Equus quagga,Plains Zebra,Mammalia,serengeti,-2.388349,34.807443,2026-10-12
+Equus quagga,Plains Zebra,Mammalia,serengeti,-1.573248,35.089341,2026-10-27
 Equus quagga,Plains Zebra,Mammalia,serengeti,-2.465291,34.997817,2026-11-08
 Equus quagga,Plains Zebra,Mammalia,serengeti,-2.777598,34.845917,2025-01-02
 Equus quagga,Plains Zebra,Mammalia,serengeti,-1.459433,35.024327,2025-01-13
@@ -998,7 +999,6 @@ Equus quagga,Plains Zebra,Mammalia,serengeti,-2.031502,34.736561,2025-08-25
 Equus quagga,Plains Zebra,Mammalia,serengeti,-3.088272,35.415497,2025-08-24
 Equus quagga,Plains Zebra,Mammalia,serengeti,-2.264509,34.219008,2025-08-02
 Equus quagga,Plains Zebra,Mammalia,serengeti,-2.366792,34.376257,2025-08-02
-Equus quagga,Plains Zebra,Mammalia,serengeti,-2.37217,34.228321,2025-08-02
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-3.168363,35.543103,2026-01-05
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.469643,35.014633,2026-01-01
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.786595,34.976429,2026-01-02
@@ -1198,6 +1198,7 @@ Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-3.185872,35.576835,2026-09-07
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.512475,34.83789,2026-09-22
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.477072,35.113445,2026-09-29
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.435822,34.766042,2026-09-29
+Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.563262,35.185924,2026-09-01
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.547617,35.039543,2026-10-02
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.4755,35.486478,2026-10-01
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.710362,34.934703,2026-10-06
@@ -1217,6 +1218,7 @@ Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-3.166487,35.600966,2026-10-14
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-3.157044,35.597578,2026-10-31
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.367966,34.565852,2026-10-12
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.416098,34.685651,2026-10-09
+Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.475713,35.108578,2026-10-27
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.419121,34.820541,2026-11-08
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-3.16635,35.537455,2025-01-03
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.959363,35.383308,2025-01-17
@@ -1466,6 +1468,8 @@ Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.231211,34.787274,2024-01-12
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.612456,35.321194,2024-01-03
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-3.154058,35.676178,2024-01-06
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.502725,35.115,2024-01-13
+Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.459603,35.093384,2024-01-13
+Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.476077,35.11261,2024-01-13
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.986367,34.928554,2024-02-04
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.962544,34.907212,2024-02-04
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.972829,34.915452,2024-02-04
@@ -1495,10 +1499,6 @@ Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-3.056072,34.971197,2024-02-06
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-1.533755,35.038692,2024-03-01
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.891381,35.10655,2024-03-04
 Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.866429,35.063161,2024-03-04
-Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.419795,34.891443,2024-03-09
-Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.69885,34.932033,2024-03-04
-Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-3.173774,35.51895,2024-03-06
-Crocuta crocuta,Spotted Hyena,Mammalia,serengeti,-2.893924,35.11089,2024-03-04
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.458121,35.05989,2026-01-18
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.596493,35.384591,2026-01-06
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.451155,35.115893,2026-01-18
@@ -1678,8 +1678,10 @@ Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.470499,34.83644,2026-10-12
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.549385,34.842164,2026-10-17
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.469093,35.127032,2026-10-26
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.486347,35.165359,2026-10-29
+Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.552784,35.022361,2026-10-27
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.987966,34.829673,2026-11-07
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.946067,34.879777,2026-11-07
+Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.78925,35.057436,2026-11-11
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.449508,35.159191,2025-01-14
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.699094,35.186785,2025-01-27
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.844113,34.986019,2025-01-24
@@ -1818,6 +1820,7 @@ Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.371095,34.980042,2025-08-04
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.329192,34.961225,2025-08-04
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.594857,35.164993,2025-08-01
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.494594,34.928804,2025-08-28
+Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.979406,34.634498,2025-08-17
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.569913,34.982592,2025-09-14
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.416308,34.924857,2025-09-11
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.580779,34.896124,2025-09-01
@@ -1888,6 +1891,7 @@ Acinonyx jubatus,Cheetah,Mammalia,serengeti,-3.012707,35.441969,2024-01-14
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.236872,34.734506,2024-01-12
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.572152,35.023974,2024-01-03
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.551574,35.168864,2024-01-13
+Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.549074,35.138502,2024-01-13
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.952386,34.900469,2024-02-03
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.853871,34.829741,2024-02-03
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.924312,34.921761,2024-02-04
@@ -1995,10 +1999,6 @@ Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.748406,34.900695,2024-09-02
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.454481,34.8488,2024-09-09
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.002091,34.757296,2024-09-07
 Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.826042,34.639651,2024-09-16
-Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.532139,34.61274,2024-09-16
-Acinonyx jubatus,Cheetah,Mammalia,serengeti,-2.562924,34.773597,2024-09-16
-Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.466049,35.267406,2024-10-13
-Acinonyx jubatus,Cheetah,Mammalia,serengeti,-1.557126,35.124413,2024-10-21
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.908106,35.032262,2026-01-06
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-3.150887,34.885066,2026-01-13
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.580382,34.85062,2026-01-12
@@ -2155,6 +2155,7 @@ Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.421367,34.801525,2026-0
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-3.156773,35.500005,2026-09-14
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-1.458783,35.347721,2026-09-15
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.458927,34.670931,2026-09-24
+Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.288364,34.618445,2026-09-07
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.382612,34.703084,2026-10-07
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-1.498594,35.06473,2026-10-04
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-1.531807,35.135598,2026-10-03
@@ -2498,4 +2499,3 @@ Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.990095,34.98076,2025-04
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-3.1907,35.536912,2025-04-06
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-3.022292,34.997047,2025-04-12
 Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.491635,34.90446,2025-04-08
-Sagittarius serpentarius,Secretarybird,Aves,serengeti,-2.338852,34.835255,2025-04-14

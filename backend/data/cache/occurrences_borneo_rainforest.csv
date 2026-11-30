@@ -200,6 +200,7 @@ Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.824465,117.860638,
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,4.987059,117.854351,2026-09-01
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.808592,117.999125,2026-09-01
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.536564,118.108522,2026-09-22
+Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.817409,117.916466,2026-09-13
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.546251,118.346501,2026-10-04
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.851952,117.928306,2026-10-02
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.822263,117.883223,2026-10-01
@@ -498,7 +499,6 @@ Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.511366,118.233148,
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.594818,118.261343,2024-08-17
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.802006,117.813246,2024-08-18
 Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.42086,118.351896,2024-08-19
-Pongo pygmaeus,Bornean Orangutan,Mammalia,borneo_rainforest,5.864867,117.953008,2024-08-27
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.467397,118.182294,2026-01-31
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.477337,118.375898,2026-02-05
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.594555,118.249045,2026-02-04
@@ -738,6 +738,8 @@ Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.764899,118.313091
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.650007,118.406684,2026-11-02
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.68124,118.223649,2026-11-03
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.78873,118.348137,2026-11-03
+Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.831062,117.934369,2026-11-12
+Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.578786,118.041299,2026-11-08
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.483569,118.347559,2025-01-02
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.503892,118.260101,2025-01-03
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.486978,118.200634,2025-01-03
@@ -997,8 +999,6 @@ Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.546584,117.895338
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.618214,118.235628,2025-11-26
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.640144,118.257884,2025-11-25
 Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.580905,118.216367,2025-12-04
-Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.549241,118.231155,2025-12-13
-Nasalis larvatus,Proboscis Monkey,Mammalia,borneo_rainforest,5.525986,118.330284,2025-12-25
 Neofelis diardi,Sunda Clouded Leopard,Mammalia,borneo_rainforest,5.570328,117.259864,2025-07-17
 Neofelis diardi,Sunda Clouded Leopard,Mammalia,borneo_rainforest,5.363396,117.506041,2025-08-16
 Neofelis diardi,Sunda Clouded Leopard,Mammalia,borneo_rainforest,5.532343,118.285361,2024-08-09
@@ -1695,7 +1695,10 @@ Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.57574,118.385877
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.51852,118.110107,2026-10-12
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,4.560212,117.851364,2026-10-11
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.502113,117.587109,2026-10-07
+Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.400503,118.384002,2026-10-18
+Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.358701,117.497779,2026-10-16
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.656358,118.201848,2026-11-03
+Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.560754,118.173795,2026-11-13
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.432215,118.023271,2025-01-02
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.429603,118.216877,2025-01-03
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.423219,118.044663,2025-01-20
@@ -2022,6 +2025,3 @@ Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.53757,118.297106
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.0198,117.7462,2025-04-04
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.537432,118.295783,2025-04-14
 Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.479786,118.269483,2025-04-30
-Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.0198,117.7462,2025-04-16
-Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.479786,118.269483,2025-04-30
-Buceros rhinoceros,Rhinoceros Hornbill,Aves,borneo_rainforest,5.434896,117.922025,2025-04-04

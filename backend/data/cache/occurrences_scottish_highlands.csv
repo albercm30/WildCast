@@ -87,6 +87,7 @@ Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.684907,-4.575298,2026-08-
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.74786,-3.87958,2026-08-19
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.738716,-3.654189,2026-08-02
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.684907,-4.575298,2026-08-14
+Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.612493,-4.014249,2026-08-26
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.234837,-3.541013,2026-09-11
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.755298,-3.790142,2026-09-19
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.253626,-3.349574,2026-09-21
@@ -95,6 +96,7 @@ Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.158737,-3.818512,2026-09-
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.825992,-3.458947,2026-10-13
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.802695,-3.432925,2026-10-13
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.733455,-3.728167,2026-10-18
+Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.200536,-3.82818,2026-10-20
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.58675,-4.40039,2025-01-29
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.882043,-2.924014,2025-01-22
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,56.880787,-3.421021,2025-01-11
@@ -497,8 +499,6 @@ Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.081,-3.921,2024-08-26
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.093,-3.899,2024-08-04
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.15,-3.665,2024-08-02
 Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.23,-3.619,2024-08-23
-Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.257,-3.684,2024-08-19
-Cervus elaphus,Red Deer,Mammalia,scottish_highlands,57.263,-3.689,2024-08-22
 Aquila chrysaetos,Golden Eagle,Aves,scottish_highlands,57.3,-4.0,2026-04-10
 Aquila chrysaetos,Golden Eagle,Aves,scottish_highlands,57.2,-3.2,2026-05-21
 Aquila chrysaetos,Golden Eagle,Aves,scottish_highlands,57.076296,-3.361564,2026-06-05
@@ -2055,6 +2055,7 @@ Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,56.886244,-3.400918,2022-04-
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.169293,-3.600867,2022-04-14
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.108325,-3.685052,2022-04-16
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,56.886244,-3.400918,2022-04-19
+Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.107814,-3.688439,2022-04-16
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.059588,-3.883342,2022-05-19
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.250911,-3.378787,2022-05-14
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.415292,-4.075386,2022-05-21
@@ -2144,4 +2145,3 @@ Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,56.977316,-3.390023,2021-08-
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.124893,-3.003711,2021-08-10
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,56.886244,-3.400918,2021-08-24
 Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.0704,-3.6691,2021-09-11
-Lagopus muta,Rock Ptarmigan,Aves,scottish_highlands,57.051013,-3.556947,2021-09-09

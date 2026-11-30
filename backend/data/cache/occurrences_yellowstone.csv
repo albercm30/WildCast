@@ -178,6 +178,7 @@ Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.845015,-110.283357,202
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.756838,-110.506178,2026-07-26
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.657632,-110.572111,2026-07-29
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.941228,-110.046449,2026-07-28
+Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.086986,-110.71506,2026-07-03
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.678922,-110.48428,2026-08-01
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.623385,-111.022478,2026-08-09
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.803439,-110.21077,2026-08-03
@@ -498,7 +499,6 @@ Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.765727,-110.759656,202
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.92754,-110.737583,2024-05-12
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.939991,-110.739367,2024-05-27
 Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.790594,-110.887074,2024-05-24
-Ursus arctos,Brown / Grizzly Bear,Mammalia,yellowstone,44.791055,-110.518214,2024-05-03
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.761152,-110.896989,2026-01-03
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.659264,-110.614751,2026-01-20
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.804908,-111.215697,2026-02-11
@@ -894,6 +894,7 @@ Canis lupus,Gray Wolf,Mammalia,yellowstone,44.888417,-110.554396,2024-12-24
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.459563,-110.503142,2023-01-22
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.424599,-110.558427,2023-01-22
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.450989,-110.538883,2023-01-22
+Canis lupus,Gray Wolf,Mammalia,yellowstone,44.474709,-110.454467,2023-01-22
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.876113,-110.566022,2023-02-26
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.41189,-110.409142,2023-02-14
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.964211,-110.73516,2023-04-20
@@ -998,7 +999,6 @@ Canis lupus,Gray Wolf,Mammalia,yellowstone,44.917998,-110.526001,2022-05-05
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.827716,-110.300385,2022-05-21
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.952808,-110.36688,2022-05-21
 Canis lupus,Gray Wolf,Mammalia,yellowstone,44.841337,-110.343915,2022-05-21
-Canis lupus,Gray Wolf,Mammalia,yellowstone,44.849457,-110.263837,2022-05-21
 Bison bison,American Bison,Mammalia,yellowstone,44.606367,-110.846914,2026-01-03
 Bison bison,American Bison,Mammalia,yellowstone,44.51132,-110.833992,2026-01-10
 Bison bison,American Bison,Mammalia,yellowstone,44.57047,-110.816963,2026-01-20
@@ -1467,6 +1467,10 @@ Bison bison,American Bison,Mammalia,yellowstone,44.569442,-110.833847,2026-06-11
 Bison bison,American Bison,Mammalia,yellowstone,44.46263,-110.835809,2026-06-04
 Bison bison,American Bison,Mammalia,yellowstone,44.708924,-110.491029,2026-06-08
 Bison bison,American Bison,Mammalia,yellowstone,44.596148,-110.561249,2026-06-05
+Bison bison,American Bison,Mammalia,yellowstone,44.574658,-110.832061,2026-06-11
+Bison bison,American Bison,Mammalia,yellowstone,44.569806,-110.816392,2026-06-08
+Bison bison,American Bison,Mammalia,yellowstone,44.56805,-110.815169,2026-06-08
+Bison bison,American Bison,Mammalia,yellowstone,44.56805,-110.815169,2026-06-08
 Bison bison,American Bison,Mammalia,yellowstone,44.679322,-110.488525,2026-07-03
 Bison bison,American Bison,Mammalia,yellowstone,44.789988,-110.737838,2026-07-02
 Bison bison,American Bison,Mammalia,yellowstone,44.638273,-110.859626,2026-07-01
@@ -1495,10 +1499,6 @@ Bison bison,American Bison,Mammalia,yellowstone,44.531453,-110.460465,2026-07-02
 Bison bison,American Bison,Mammalia,yellowstone,44.550153,-110.400192,2026-07-06
 Bison bison,American Bison,Mammalia,yellowstone,44.842142,-110.172685,2026-07-07
 Bison bison,American Bison,Mammalia,yellowstone,44.62443,-110.434595,2026-07-09
-Bison bison,American Bison,Mammalia,yellowstone,44.623095,-110.434511,2026-07-04
-Bison bison,American Bison,Mammalia,yellowstone,44.869479,-110.176037,2026-07-10
-Bison bison,American Bison,Mammalia,yellowstone,44.73602,-110.495828,2026-07-07
-Bison bison,American Bison,Mammalia,yellowstone,44.880462,-110.216214,2026-07-02
 Haliaeetus leucocephalus,Bald Eagle,Aves,yellowstone,45.078456,-110.772537,2026-01-01
 Haliaeetus leucocephalus,Bald Eagle,Aves,yellowstone,44.579462,-110.830497,2026-01-10
 Haliaeetus leucocephalus,Bald Eagle,Aves,yellowstone,44.499695,-111.255562,2026-01-17
@@ -2252,6 +2252,7 @@ Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.986294,-110.699632,2026-0
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.967312,-110.693642,2026-06-19
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.535097,-110.435882,2026-06-01
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.889851,-110.358273,2026-06-19
+Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.976908,-110.700103,2026-06-19
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.7234,-110.494217,2026-07-03
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.723095,-110.494125,2026-07-01
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.96518,-110.705155,2026-07-01
@@ -2498,4 +2499,3 @@ Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.977934,-110.699024,2026-0
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.580547,-110.414357,2026-09-03
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.634838,-110.447992,2026-09-05
 Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.972675,-110.703797,2026-09-09
-Cervus canadensis,Elk (Wapiti),Mammalia,yellowstone,44.649158,-110.946213,2026-09-15
