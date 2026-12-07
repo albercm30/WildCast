@@ -182,6 +182,7 @@ Loxodonta africana,African Elephant,Mammalia,kruger,-24.552611,31.480314,2026-08
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.044802,30.756579,2026-08-12
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.266413,31.626211,2026-08-16
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.171401,30.745723,2026-08-18
+Loxodonta africana,African Elephant,Mammalia,kruger,-24.025479,31.226309,2026-08-05
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.579718,31.539739,2026-09-16
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.554307,31.422584,2026-09-08
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.174406,30.833957,2026-09-15
@@ -253,6 +254,8 @@ Loxodonta africana,African Elephant,Mammalia,kruger,-24.444407,31.384684,2026-11
 Loxodonta africana,African Elephant,Mammalia,kruger,-23.83178,31.47192,2026-11-11
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.054434,30.99229,2026-11-16
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.635017,31.998327,2026-11-06
+Loxodonta africana,African Elephant,Mammalia,kruger,-24.325458,30.88488,2026-11-22
+Loxodonta africana,African Elephant,Mammalia,kruger,-23.653073,31.59697,2026-11-20
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.104733,30.852312,2025-01-01
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.439366,31.878459,2025-01-03
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.165196,30.943458,2025-01-06
@@ -423,6 +426,9 @@ Loxodonta africana,African Elephant,Mammalia,kruger,-24.573081,31.478684,2025-06
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.272629,31.241748,2025-06-22
 Loxodonta africana,African Elephant,Mammalia,kruger,-23.650074,31.378729,2025-06-26
 Loxodonta africana,African Elephant,Mammalia,kruger,-23.854776,31.495893,2025-06-10
+Loxodonta africana,African Elephant,Mammalia,kruger,-23.984025,31.578052,2025-06-19
+Loxodonta africana,African Elephant,Mammalia,kruger,-23.996247,31.475118,2025-06-19
+Loxodonta africana,African Elephant,Mammalia,kruger,-23.834976,31.409474,2025-06-21
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.257132,31.013169,2025-07-03
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.398114,31.13959,2025-07-01
 Loxodonta africana,African Elephant,Mammalia,kruger,-23.64453,31.500823,2025-07-06
@@ -493,12 +499,6 @@ Loxodonta africana,African Elephant,Mammalia,kruger,-24.074493,30.945093,2025-07
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.253971,31.709916,2025-07-19
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.70233,31.622565,2025-07-20
 Loxodonta africana,African Elephant,Mammalia,kruger,-24.497164,31.227125,2025-07-20
-Loxodonta africana,African Elephant,Mammalia,kruger,-24.108995,30.949632,2025-07-25
-Loxodonta africana,African Elephant,Mammalia,kruger,-24.2709,31.660069,2025-07-19
-Loxodonta africana,African Elephant,Mammalia,kruger,-24.583985,31.158947,2025-07-25
-Loxodonta africana,African Elephant,Mammalia,kruger,-24.540867,31.100401,2025-07-25
-Loxodonta africana,African Elephant,Mammalia,kruger,-24.362626,31.732323,2025-07-20
-Loxodonta africana,African Elephant,Mammalia,kruger,-24.640722,31.701039,2025-07-20
 Panthera leo,Lion,Mammalia,kruger,-24.615243,31.960007,2026-01-05
 Panthera leo,Lion,Mammalia,kruger,-24.693746,31.548705,2026-01-01
 Panthera leo,Lion,Mammalia,kruger,-24.344372,31.700056,2026-01-07
@@ -674,6 +674,7 @@ Panthera leo,Lion,Mammalia,kruger,-24.474071,31.599866,2026-10-29
 Panthera leo,Lion,Mammalia,kruger,-24.661514,31.46338,2026-10-28
 Panthera leo,Lion,Mammalia,kruger,-24.43175,31.73309,2026-10-31
 Panthera leo,Lion,Mammalia,kruger,-23.841523,31.565035,2026-10-29
+Panthera leo,Lion,Mammalia,kruger,-24.709294,31.597728,2026-11-20
 Panthera leo,Lion,Mammalia,kruger,-24.205889,31.287023,2025-01-03
 Panthera leo,Lion,Mammalia,kruger,-24.527923,31.451689,2025-01-14
 Panthera leo,Lion,Mammalia,kruger,-24.106205,31.745709,2025-01-11
@@ -719,6 +720,7 @@ Panthera leo,Lion,Mammalia,kruger,-23.280652,31.310819,2025-03-10
 Panthera leo,Lion,Mammalia,kruger,-24.344364,31.021047,2025-03-22
 Panthera leo,Lion,Mammalia,kruger,-24.072361,30.910038,2025-03-23
 Panthera leo,Lion,Mammalia,kruger,-23.806165,31.445144,2025-03-05
+Panthera leo,Lion,Mammalia,kruger,-24.232944,31.309816,2025-03-22
 Panthera leo,Lion,Mammalia,kruger,-24.114145,31.041831,2025-04-13
 Panthera leo,Lion,Mammalia,kruger,-24.30148,31.391462,2025-04-03
 Panthera leo,Lion,Mammalia,kruger,-24.462193,31.397589,2025-04-07
@@ -750,6 +752,7 @@ Panthera leo,Lion,Mammalia,kruger,-24.311546,31.205142,2025-06-27
 Panthera leo,Lion,Mammalia,kruger,-24.462643,31.484103,2025-06-26
 Panthera leo,Lion,Mammalia,kruger,-24.356045,31.319384,2025-06-19
 Panthera leo,Lion,Mammalia,kruger,-23.922518,31.543183,2025-06-10
+Panthera leo,Lion,Mammalia,kruger,-23.912236,31.546557,2025-06-27
 Panthera leo,Lion,Mammalia,kruger,-24.23734,31.909374,2025-07-09
 Panthera leo,Lion,Mammalia,kruger,-24.370145,30.9237,2025-07-21
 Panthera leo,Lion,Mammalia,kruger,-24.0791,30.906067,2025-07-20
@@ -790,6 +793,7 @@ Panthera leo,Lion,Mammalia,kruger,-23.856729,30.78175,2025-07-30
 Panthera leo,Lion,Mammalia,kruger,-23.998255,31.578427,2025-07-14
 Panthera leo,Lion,Mammalia,kruger,-23.909141,31.466364,2025-07-13
 Panthera leo,Lion,Mammalia,kruger,-23.905446,31.450885,2025-07-19
+Panthera leo,Lion,Mammalia,kruger,-23.940371,31.497936,2025-07-27
 Panthera leo,Lion,Mammalia,kruger,-24.618048,31.437822,2025-08-10
 Panthera leo,Lion,Mammalia,kruger,-24.066892,30.922917,2025-08-07
 Panthera leo,Lion,Mammalia,kruger,-23.351751,31.371666,2025-08-08
@@ -995,10 +999,6 @@ Panthera leo,Lion,Mammalia,kruger,-23.844832,31.535939,2024-04-27
 Panthera leo,Lion,Mammalia,kruger,-23.934446,31.412932,2024-04-27
 Panthera leo,Lion,Mammalia,kruger,-23.924014,31.445399,2024-04-01
 Panthera leo,Lion,Mammalia,kruger,-23.87131,31.44662,2024-04-01
-Panthera leo,Lion,Mammalia,kruger,-24.628862,31.790937,2024-04-27
-Panthera leo,Lion,Mammalia,kruger,-24.584411,31.963345,2024-04-27
-Panthera leo,Lion,Mammalia,kruger,-24.55076,31.560241,2024-04-28
-Panthera leo,Lion,Mammalia,kruger,-24.357841,31.186089,2024-04-22
 Giraffa camelopardalis,Giraffe,Mammalia,kruger,-24.046465,31.420898,2022-09-18
 Giraffa camelopardalis,Giraffe,Mammalia,kruger,-23.529978,31.409687,2022-10-30
 Giraffa camelopardalis,Giraffe,Mammalia,kruger,-23.316586,31.321346,2022-10-30
@@ -1084,6 +1084,7 @@ Panthera pardus,Leopard,Mammalia,kruger,-23.986722,31.563247,2026-08-12
 Panthera pardus,Leopard,Mammalia,kruger,-23.973755,31.469492,2026-08-11
 Panthera pardus,Leopard,Mammalia,kruger,-24.083333,31.405724,2026-08-21
 Panthera pardus,Leopard,Mammalia,kruger,-24.466946,31.504128,2026-08-13
+Panthera pardus,Leopard,Mammalia,kruger,-24.079533,31.212772,2026-08-05
 Panthera pardus,Leopard,Mammalia,kruger,-24.293525,30.92126,2026-09-14
 Panthera pardus,Leopard,Mammalia,kruger,-24.563712,31.022464,2026-09-16
 Panthera pardus,Leopard,Mammalia,kruger,-24.0279,30.855266,2026-09-14
@@ -1110,6 +1111,7 @@ Panthera pardus,Leopard,Mammalia,kruger,-23.848488,31.559389,2026-10-31
 Panthera pardus,Leopard,Mammalia,kruger,-24.440128,31.962527,2026-11-04
 Panthera pardus,Leopard,Mammalia,kruger,-23.457132,31.254337,2026-11-03
 Panthera pardus,Leopard,Mammalia,kruger,-24.70193,31.678098,2026-11-06
+Panthera pardus,Leopard,Mammalia,kruger,-24.673725,31.435201,2026-11-21
 Panthera pardus,Leopard,Mammalia,kruger,-24.673734,31.573528,2025-01-14
 Panthera pardus,Leopard,Mammalia,kruger,-24.656329,31.46108,2025-01-08
 Panthera pardus,Leopard,Mammalia,kruger,-23.80657,31.593745,2025-01-11
@@ -1145,6 +1147,7 @@ Panthera pardus,Leopard,Mammalia,kruger,-23.818955,31.589077,2025-06-18
 Panthera pardus,Leopard,Mammalia,kruger,-24.208937,31.206888,2025-06-27
 Panthera pardus,Leopard,Mammalia,kruger,-24.579785,31.40148,2025-06-24
 Panthera pardus,Leopard,Mammalia,kruger,-24.596242,31.310715,2025-06-20
+Panthera pardus,Leopard,Mammalia,kruger,-23.849211,31.423598,2025-06-29
 Panthera pardus,Leopard,Mammalia,kruger,-24.415382,31.059246,2025-07-08
 Panthera pardus,Leopard,Mammalia,kruger,-24.227525,30.914722,2025-07-14
 Panthera pardus,Leopard,Mammalia,kruger,-24.474608,31.053955,2025-07-15
@@ -1508,9 +1511,6 @@ Panthera pardus,Leopard,Mammalia,kruger,-24.255706,31.241275,2019-11-16
 Panthera pardus,Leopard,Mammalia,kruger,-24.539073,31.963339,2019-11-09
 Panthera pardus,Leopard,Mammalia,kruger,-24.358927,31.651057,2019-11-19
 Panthera pardus,Leopard,Mammalia,kruger,-23.96793,31.501564,2019-11-23
-Panthera pardus,Leopard,Mammalia,kruger,-24.540402,31.696952,2019-11-19
-Panthera pardus,Leopard,Mammalia,kruger,-24.037707,31.635072,2019-11-20
-Panthera pardus,Leopard,Mammalia,kruger,-23.815103,31.478538,2019-11-21
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.162002,30.848526,2026-01-20
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.287972,31.742956,2026-01-14
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.517973,30.80259,2026-01-01
@@ -1663,6 +1663,9 @@ Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.27914,31.461356,2025-0
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.05257,31.301988,2025-06-26
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.395247,30.794747,2025-06-19
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.988385,31.55474,2025-06-10
+Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.9291,31.460995,2025-06-26
+Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.9291,31.460995,2025-06-19
+Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.9291,31.460995,2025-06-21
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.928083,31.385862,2025-07-10
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.411478,31.612414,2025-07-08
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.382582,31.908499,2025-07-09
@@ -2008,6 +2011,3 @@ Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.1149,31.69257,2022-07-
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.988385,31.55474,2022-07-10
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.988385,31.55474,2022-07-10
 Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.322837,31.642438,2022-07-20
-Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-24.176106,31.645537,2022-07-19
-Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.950401,31.149555,2022-07-10
-Tragelaphus strepsiceros,Greater Kudu,Mammalia,kruger,-23.983298,31.55474,2022-07-15
