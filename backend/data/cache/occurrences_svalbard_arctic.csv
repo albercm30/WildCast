@@ -63,6 +63,7 @@ Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.44,16.37,2024-06-07
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.44,16.37,2024-06-07
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.928718,12.332286,2024-07-20
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.930713,12.298064,2024-07-20
+Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.5,16.0,2024-07-01
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.929749,12.45406,2024-08-16
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.927543,12.451086,2024-08-18
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,79.11,11.43,2024-08-09
@@ -164,6 +165,7 @@ Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.52,19.24,2019-06-19
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.52,19.24,2019-06-19
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.555595,16.396488,2019-06-11
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.553237,16.11798,2019-06-10
+Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,77.88175,17.877541,2019-06-26
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.973273,11.963708,2019-07-02
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,77.54995,15.060639,2019-07-22
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,79.115362,11.812191,2019-07-21
@@ -187,6 +189,8 @@ Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.65,16.85,2018-08-29
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.92,12.44,2018-08-02
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.061515,13.598527,2018-08-03
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.641423,16.926902,2018-08-16
+Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.328594,12.859937,2018-09-08
+Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.300469,12.837964,2018-09-08
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.27368,19.481506,2017-03-19
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,78.91,11.91,2017-04-22
 Ursus maritimus,Polar Bear,Mammalia,svalbard_arctic,79.066712,11.651271,2017-04-01
@@ -515,6 +519,7 @@ Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.529615,16.045641,2025-07-0
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.926057,11.922204,2025-07-03
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.92,11.92,2025-07-13
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.436485,16.644451,2025-07-09
+Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.5,16.0,2025-07-01
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.220609,15.621553,2025-08-05
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.207421,15.588008,2025-08-09
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.229144,15.321907,2025-08-22
@@ -735,7 +740,6 @@ Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.927538,11.913349,2019-06-0
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,77.756683,14.395095,2019-06-05
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.897835,12.200036,2019-06-11
 Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.897835,12.200036,2019-06-28
-Vulpes lagopus,Arctic Fox,Mammalia,svalbard_arctic,78.897835,12.200036,2019-06-07
 Bubo scandiacus,Snowy Owl,Aves,svalbard_arctic,77.518386,14.846385,2024-02-24
 Bubo scandiacus,Snowy Owl,Aves,svalbard_arctic,78.387034,16.958351,2024-02-25
 Bubo scandiacus,Snowy Owl,Aves,svalbard_arctic,79.120254,16.185162,2019-01-27
