@@ -65,6 +65,7 @@ Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.300976,153.
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.564072,152.902642,2026-05-17
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.561494,152.90023,2026-05-15
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.676617,152.91698,2026-05-15
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.597129,152.899582,2026-05-31
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.694125,153.02672,2026-06-02
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.299944,153.033561,2026-06-06
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.583572,152.927702,2026-06-14
@@ -136,6 +137,8 @@ Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.297228,153.
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.299205,153.035383,2026-10-19
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.300468,153.038758,2026-10-19
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.300415,153.0387,2026-10-19
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.679261,152.926731,2026-10-27
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.679261,152.926731,2026-10-27
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.272313,152.986535,2026-11-13
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.272313,152.986535,2026-11-13
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.263523,152.992203,2026-11-18
@@ -152,6 +155,12 @@ Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.319016,153.
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.273703,153.097092,2026-11-18
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.273849,152.987781,2026-11-24
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.574859,152.940639,2026-11-26
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.271593,152.985815,2026-11-29
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.296487,153.040243,2026-12-06
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.299944,153.033561,2026-12-04
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.296487,153.040243,2026-12-06
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.296487,153.040243,2026-12-06
+Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.676169,152.926444,2026-12-09
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.300619,153.036492,2025-01-01
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.576492,152.938511,2025-01-04
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.297156,153.037292,2025-01-08
@@ -490,15 +499,6 @@ Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.297896,153.
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.574867,152.915698,2020-02-18
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.564897,152.930556,2020-03-04
 Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.299797,153.032591,2020-04-28
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.60345,152.98861,2020-04-25
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.296622,153.043653,2020-04-08
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.602716,153.116813,2020-04-17
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.576224,152.939161,2020-05-19
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.630247,152.90444,2020-05-24
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.648078,152.870478,2020-06-19
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.300353,153.034637,2020-06-01
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.298193,153.041145,2020-06-05
-Macropus giganteus,Eastern Grey Kangaroo,Mammalia,brisbane_urban,-27.299206,153.041214,2020-06-29
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.447373,152.948143,2026-01-10
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.387121,153.00556,2026-01-09
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.445216,152.945842,2026-01-26
@@ -551,6 +551,9 @@ Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.462151
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.678978,152.926975,2026-11-27
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.679028,152.926978,2026-11-27
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.510508,152.934997,2026-11-29
+Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.540212,152.94462,2026-11-04
+Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.462167,153.016831,2026-12-03
+Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.462182,153.016906,2026-12-03
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.551322,152.954585,2025-02-20
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.529491,153.083633,2025-02-21
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.383125,153.057704,2025-03-19
@@ -996,9 +999,6 @@ Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.529355
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.444497,153.061614,2019-09-12
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.533782,152.968815,2019-10-07
 Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.47406,153.029108,2019-10-12
-Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.379896,153.039051,2019-10-10
-Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.379891,153.039045,2019-10-09
-Pteropus poliocephalus,Grey-headed Flying Fox,Mammalia,brisbane_urban,-27.379898,153.038993,2019-10-09
 Gymnorhina tibicen,Australian Magpie,Aves,brisbane_urban,-27.542618,153.07251,2026-01-02
 Gymnorhina tibicen,Australian Magpie,Aves,brisbane_urban,-27.384512,153.096053,2026-01-04
 Gymnorhina tibicen,Australian Magpie,Aves,brisbane_urban,-27.442905,153.02565,2026-01-03

@@ -26,6 +26,8 @@ Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.881485,-72.761082,2026-10-25
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.831452,-72.611409,2026-11-09
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.887386,-72.799912,2026-11-22
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-49.981579,-73.096882,2026-11-23
+Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.987467,-72.878888,2026-11-22
+Puma concolor,Puma / Cougar,Mammalia,patagonia,-51.084891,-72.662277,2026-12-05
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-51.188613,-73.060848,2025-01-15
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-51.078946,-72.974647,2025-01-19
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.983824,-72.70832,2025-01-10
@@ -497,8 +499,6 @@ Puma concolor,Puma / Cougar,Mammalia,patagonia,-51.081389,-73.235702,2021-09-19
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-51.081389,-73.235702,2021-09-19
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.966045,-72.798557,2021-09-13
 Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.966045,-72.798557,2021-09-13
-Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.966045,-72.798557,2021-09-13
-Puma concolor,Puma / Cougar,Mammalia,patagonia,-50.966045,-72.798557,2021-09-13
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.178595,-72.485763,2026-01-14
 Lama guanicoe,Guanaco,Mammalia,patagonia,-50.337958,-72.264798,2026-01-07
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.027628,-72.774628,2026-01-19
@@ -625,6 +625,14 @@ Lama guanicoe,Guanaco,Mammalia,patagonia,-51.313579,-72.603838,2026-11-17
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.001446,-72.84429,2026-11-19
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.049553,-72.535963,2026-11-28
 Lama guanicoe,Guanaco,Mammalia,patagonia,-49.930717,-73.711814,2026-11-29
+Lama guanicoe,Guanaco,Mammalia,patagonia,-51.070309,-72.551288,2026-11-17
+Lama guanicoe,Guanaco,Mammalia,patagonia,-51.010434,-72.811042,2026-11-27
+Lama guanicoe,Guanaco,Mammalia,patagonia,-51.040118,-72.890649,2026-11-23
+Lama guanicoe,Guanaco,Mammalia,patagonia,-51.0656,-72.99955,2026-12-10
+Lama guanicoe,Guanaco,Mammalia,patagonia,-50.338222,-72.251555,2026-12-02
+Lama guanicoe,Guanaco,Mammalia,patagonia,-49.916847,-73.179873,2026-12-03
+Lama guanicoe,Guanaco,Mammalia,patagonia,-50.926105,-72.718895,2026-12-12
+Lama guanicoe,Guanaco,Mammalia,patagonia,-51.256719,-72.369388,2026-12-06
 Lama guanicoe,Guanaco,Mammalia,patagonia,-50.96647,-72.698258,2025-01-13
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.27458,-72.867619,2025-01-16
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.047128,-72.927422,2025-01-15
@@ -682,6 +690,15 @@ Lama guanicoe,Guanaco,Mammalia,patagonia,-50.931769,-72.731125,2025-03-29
 Lama guanicoe,Guanaco,Mammalia,patagonia,-50.900836,-72.727958,2025-03-29
 Lama guanicoe,Guanaco,Mammalia,patagonia,-50.964,-72.7986,2025-03-08
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.041301,-72.91023,2025-03-16
+Lama guanicoe,Guanaco,Mammalia,patagonia,-50.977062,-72.768387,2025-03-04
+Lama guanicoe,Guanaco,Mammalia,patagonia,-51.114502,-72.545158,2025-03-04
+Lama guanicoe,Guanaco,Mammalia,patagonia,-50.976185,-72.792274,2025-03-04
+Lama guanicoe,Guanaco,Mammalia,patagonia,-51.077991,-72.550705,2025-03-04
+Lama guanicoe,Guanaco,Mammalia,patagonia,-50.977062,-72.768387,2025-03-04
+Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18219,-72.48275,2025-03-04
+Lama guanicoe,Guanaco,Mammalia,patagonia,-50.977062,-72.768387,2025-03-04
+Lama guanicoe,Guanaco,Mammalia,patagonia,-50.977062,-72.768387,2025-03-04
+Lama guanicoe,Guanaco,Mammalia,patagonia,-50.977062,-72.768387,2025-03-04
 Lama guanicoe,Guanaco,Mammalia,patagonia,-50.046494,-72.136605,2025-04-08
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.053057,-72.917884,2025-04-27
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.0316,-72.875194,2025-04-02
@@ -982,23 +999,6 @@ Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
 Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-24
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.030269,-72.866827,2022-10-31
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.102158,-72.863519,2022-10-22
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.18507,-72.974168,2022-10-20
-Lama guanicoe,Guanaco,Mammalia,patagonia,-51.067995,-72.965011,2022-10-25
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.335883,-72.66887,2026-01-01
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.941088,-73.406788,2026-01-14
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.567762,-72.618575,2026-01-18
@@ -1051,6 +1051,8 @@ Vultur gryphus,Andean Condor,Aves,patagonia,-51.075283,-72.551462,2026-07-13
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.667932,-72.528672,2026-07-17
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.965632,-72.570733,2026-08-01
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.469337,-73.030012,2026-08-20
+Vultur gryphus,Andean Condor,Aves,patagonia,-50.281431,-73.232581,2026-08-21
+Vultur gryphus,Andean Condor,Aves,patagonia,-50.323633,-72.931233,2026-08-21
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.56484,-72.618532,2026-09-04
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.543968,-72.619508,2026-09-06
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.572151,-72.602462,2026-09-04
@@ -1065,6 +1067,7 @@ Vultur gryphus,Andean Condor,Aves,patagonia,-51.517147,-72.655004,2026-09-27
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.729132,-72.513122,2026-09-22
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.006367,-72.135187,2026-09-24
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.106533,-72.979751,2026-09-27
+Vultur gryphus,Andean Condor,Aves,patagonia,-50.470651,-73.059222,2026-09-10
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.508394,-73.080282,2026-10-03
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.300213,-72.419235,2026-10-25
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.891155,-72.971246,2026-10-24
@@ -1085,7 +1088,15 @@ Vultur gryphus,Andean Condor,Aves,patagonia,-51.008663,-72.591156,2026-11-08
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.873055,-72.739167,2026-11-10
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.600242,-72.792738,2026-11-15
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.538591,-72.599543,2026-11-17
+Vultur gryphus,Andean Condor,Aves,patagonia,-51.54617,-72.563347,2026-11-17
+Vultur gryphus,Andean Condor,Aves,patagonia,-51.541711,-72.608513,2026-11-17
+Vultur gryphus,Andean Condor,Aves,patagonia,-50.069551,-72.129396,2026-11-23
+Vultur gryphus,Andean Condor,Aves,patagonia,-51.063488,-72.545532,2026-11-28
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.100418,-72.976776,2026-12-02
+Vultur gryphus,Andean Condor,Aves,patagonia,-50.967847,-73.195603,2026-12-01
+Vultur gryphus,Andean Condor,Aves,patagonia,-51.041253,-72.909928,2026-12-10
+Vultur gryphus,Andean Condor,Aves,patagonia,-50.538547,-72.799992,2026-12-14
+Vultur gryphus,Andean Condor,Aves,patagonia,-50.33624,-72.602821,2026-12-05
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.270683,-72.390202,2025-01-14
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.468597,-73.032386,2025-01-18
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.337495,-72.67457,2025-01-23
@@ -1488,17 +1499,6 @@ Vultur gryphus,Andean Condor,Aves,patagonia,-51.069661,-73.08257,2025-03-01
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.234459,-72.973134,2025-03-24
 Vultur gryphus,Andean Condor,Aves,patagonia,-51.072558,-72.548211,2025-03-22
 Vultur gryphus,Andean Condor,Aves,patagonia,-50.942067,-72.944819,2025-03-27
-Vultur gryphus,Andean Condor,Aves,patagonia,-50.491165,-73.046175,2025-03-13
-Vultur gryphus,Andean Condor,Aves,patagonia,-50.942746,-72.949562,2025-03-25
-Vultur gryphus,Andean Condor,Aves,patagonia,-51.546655,-72.540202,2025-03-23
-Vultur gryphus,Andean Condor,Aves,patagonia,-51.086492,-72.599624,2025-03-24
-Vultur gryphus,Andean Condor,Aves,patagonia,-50.468905,-73.032135,2025-03-15
-Vultur gryphus,Andean Condor,Aves,patagonia,-50.9062,-72.731945,2025-03-29
-Vultur gryphus,Andean Condor,Aves,patagonia,-51.107211,-72.9874,2025-03-24
-Vultur gryphus,Andean Condor,Aves,patagonia,-51.110328,-72.567102,2025-03-22
-Vultur gryphus,Andean Condor,Aves,patagonia,-50.952222,-72.924585,2025-03-26
-Vultur gryphus,Andean Condor,Aves,patagonia,-51.028656,-73.149719,2025-03-31
-Vultur gryphus,Andean Condor,Aves,patagonia,-50.375363,-72.938401,2025-03-26
 Spheniscus magellanicus,Magellanic Penguin,Aves,patagonia,-51.818358,-73.742141,2026-10-24
 Spheniscus magellanicus,Magellanic Penguin,Aves,patagonia,-51.818778,-73.775699,2026-10-24
 Spheniscus magellanicus,Magellanic Penguin,Aves,patagonia,-51.343729,-74.09302,2026-10-24
@@ -1618,6 +1618,11 @@ Spheniscus magellanicus,Magellanic Penguin,Aves,patagonia,-50.938984,-73.70119,2
 Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-51.076253,-73.320023,2026-01-30
 Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-50.990091,-72.85127,2026-02-27
 Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-50.863271,-72.866381,2026-02-26
+Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-50.99351,-72.849954,2026-02-21
+Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-50.844584,-73.786837,2026-03-20
+Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-50.901814,-73.742908,2026-03-11
+Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-51.309519,-72.816689,2026-10-17
+Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-51.198931,-72.865942,2026-12-07
 Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-50.947791,-72.988721,2025-03-09
 Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-50.98456,-72.927071,2025-04-05
 Hippocamelus bisulcus,Huemul (South Andean Deer),Mammalia,patagonia,-50.932092,-72.956927,2025-10-29
